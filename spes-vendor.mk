@@ -568,9 +568,7 @@ PRODUCT_PACKAGES += \
     chargeonlymode \
     STFlashTool \
     batterysecret \
-    cnss-daemon_spes \
     f2player \
-    hvdcp_opti_spes \
     init.qcom.sensors \
     mi_thermald \
     sensors.qti \
