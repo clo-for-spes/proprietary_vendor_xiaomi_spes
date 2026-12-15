@@ -305,7 +305,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.campostproc@1.0 \
-    android.hardware.camera.provider@2.4-legacy_spes \
     libcapiv2svacnn \
     libcapiv2svarnn \
     libcapiv2vop \
