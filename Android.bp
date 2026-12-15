@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/xiaomi/spes",
         "hardware/xiaomi",
         "vendor/xiaomi/sm6225-common",
     ],
@@ -6627,6 +6628,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "liblog",
                 "libchrome",
+                "libbase_shim",
                 "libbase",
                 "libhardware",
                 "libpower",
@@ -7371,6 +7373,7 @@ cc_prebuilt_binary {
                 "proprietary/system/bin/chargeonlymode",
             ],
             shared_libs: [
+                "libbase_spes",
                 "libbase",
                 "libcutils",
                 "libhidlbase",
@@ -7406,6 +7409,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "liblog",
                 "libchrome",
+                "libbase_shim",
                 "libbase",
                 "libhardware",
                 "libpower",
